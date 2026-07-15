@@ -1,0 +1,250 @@
+{
+  "courses": [
+    { "id": "safety-induction", "name": "Safety Induction", "passingScore": 70 },
+    { "id": "loading-unloading", "name": "Loading & Unloading", "passingScore": 70 },
+    { "id": "ppe", "name": "Personal Protective Equipment", "passingScore": 70 },
+    { "id": "fire-safety", "name": "Fire Safety", "passingScore": 70 }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Aditi Sharma",
+      "email": "aditi.sharma@company.com",
+      "department": "Operations",
+      "role": "Warehouse Associate",
+      "joinedOn": "2026-02-10",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 92, "attempts": 1, "submittedOn": "2026-03-01T10:20:00Z" }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "skipped",
+          "assessment": { "submitted": true, "score": 68, "attempts": 2, "submittedOn": "2026-03-03T09:00:00Z" }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "watched",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        }
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@company.com",
+      "department": "Logistics",
+      "role": "Forklift Operator",
+      "joinedOn": "2026-01-22",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 100, "attempts": 1, "submittedOn": "2026-02-05T08:15:00Z" }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 88, "attempts": 1, "submittedOn": "2026-02-06T11:40:00Z" }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 76, "attempts": 1, "submittedOn": "2026-02-08T14:05:00Z" }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 84, "attempts": 1, "submittedOn": "2026-02-09T09:30:00Z" }
+        }
+      ]
+    },
+    {
+      "id": "u3",
+      "name": "Priya Nair",
+      "email": "priya.nair@company.com",
+      "department": "Operations",
+      "role": "Site Supervisor",
+      "joinedOn": "2026-03-15",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        }
+      ]
+    },
+    {
+      "id": "u4",
+      "name": "Karan Verma",
+      "email": "karan.verma@company.com",
+      "department": "Maintenance",
+      "role": "Technician",
+      "joinedOn": "2026-01-05",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 58, "attempts": 3, "submittedOn": "2026-02-14T13:00:00Z" }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "skipped",
+          "assessment": { "submitted": true, "score": 62, "attempts": 2, "submittedOn": "2026-02-16T10:10:00Z" }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 71, "attempts": 2, "submittedOn": "2026-02-18T15:45:00Z" }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        }
+      ]
+    },
+    {
+      "id": "u5",
+      "name": "Simran Kaur",
+      "email": "simran.kaur@company.com",
+      "department": "Logistics",
+      "role": "Dispatch Coordinator",
+      "joinedOn": "2026-02-28",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 80, "attempts": 1, "submittedOn": "2026-03-05T09:00:00Z" }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 94, "attempts": 1, "submittedOn": "2026-03-06T09:20:00Z" }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "skipped",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        }
+      ]
+    },
+    {
+      "id": "u6",
+      "name": "Arjun Reddy",
+      "email": "arjun.reddy@company.com",
+      "department": "Operations",
+      "role": "Warehouse Associate",
+      "joinedOn": "2025-11-18",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 100, "attempts": 1, "submittedOn": "2025-12-01T08:00:00Z" }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 90, "attempts": 1, "submittedOn": "2025-12-02T08:30:00Z" }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 95, "attempts": 1, "submittedOn": "2025-12-03T09:00:00Z" }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 91, "attempts": 1, "submittedOn": "2025-12-04T09:15:00Z" }
+        }
+      ]
+    },
+    {
+      "id": "u7",
+      "name": "Neha Joshi",
+      "email": "neha.joshi@company.com",
+      "department": "HR",
+      "role": "HR Executive",
+      "joinedOn": "2026-04-02",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "skipped",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "not-started",
+          "assessment": { "submitted": false, "score": null, "attempts": 0, "submittedOn": null }
+        }
+      ]
+    },
+    {
+      "id": "u8",
+      "name": "Vikram Singh",
+      "email": "vikram.singh@company.com",
+      "department": "Maintenance",
+      "role": "Senior Technician",
+      "joinedOn": "2025-10-11",
+      "progress": [
+        {
+          "courseId": "safety-induction",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 74, "attempts": 1, "submittedOn": "2025-11-02T10:00:00Z" }
+        },
+        {
+          "courseId": "loading-unloading",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 55, "attempts": 3, "submittedOn": "2025-11-05T11:00:00Z" }
+        },
+        {
+          "courseId": "ppe",
+          "videoStatus": "skipped",
+          "assessment": { "submitted": true, "score": 70, "attempts": 1, "submittedOn": "2025-11-07T12:00:00Z" }
+        },
+        {
+          "courseId": "fire-safety",
+          "videoStatus": "watched",
+          "assessment": { "submitted": true, "score": 89, "attempts": 1, "submittedOn": "2025-11-09T13:00:00Z" }
+        }
+      ]
+    }
+  ]
+}
